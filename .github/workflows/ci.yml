@@ -1,0 +1,40 @@
+name: evidence
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run harness
+        run: |
+          python3 evidence/2026-12-22-txq-loadfee/harness/model.py | tee harness-output.json
+          python3 -c "import json; d=json.load(open('harness-output.json')); assert d['overall_pass'], d; print('overall_pass:', d['overall_pass']); [print(c['case'], c['pass']) for c in d['cases']]"
+      - name: Verify upstream postfiatd pin (fetch + rev-parse HEAD)
+        run: bash evidence/2026-12-22-txq-loadfee/scripts/verify-upstream-pin.sh
+      - name: Verify manifest
+        working-directory: evidence/2026-12-22-txq-loadfee
+        run: sha256sum -c MANIFEST.sha256
+      - name: Tamper detection (one byte must fail verification)
+        run: |
+          rm -rf /tmp/tamper && cp -r evidence/2026-12-22-txq-loadfee /tmp/tamper
+          printf 'X' >> /tmp/tamper/REPORT.md
+          cd /tmp/tamper
+          if sha256sum -c MANIFEST.sha256; then
+            echo "TAMPER NOT DETECTED"
+            exit 1
+          else
+            echo "TAMPER DETECTED: manifest verification failed/aborted as expected"
+          fi
+      - name: Clean-clone check at exact commit
+        run: |
+          rm -rf /tmp/clean-clone
+          git clone "https://github.com/${{ github.repository }}.git" /tmp/clean-clone
+          cd /tmp/clean-clone
+          git checkout "${{ github.sha }}"
+          git rev-parse HEAD
+          python3 evidence/2026-12-22-txq-loadfee/harness/model.py
+          cd evidence/2026-12-22-txq-loadfee
+          sha256sum -c MANIFEST.sha256
+          echo "CLEAN CLONE PASS at ${{ github.sha }}"

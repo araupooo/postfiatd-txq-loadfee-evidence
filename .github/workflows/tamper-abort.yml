@@ -1,0 +1,15 @@
+name: tamper-abort-expected-failure
+on:
+  workflow_dispatch:
+jobs:
+  tamper-abort:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tamper one byte then verify manifest (expected to FAIL)
+        run: |
+          cp -r evidence/2026-12-22-txq-loadfee /tmp/tamper
+          printf 'X' >> /tmp/tamper/REPORT.md
+          cd /tmp/tamper
+          echo "Running sha256sum -c MANIFEST.sha256 on tampered copy; nonzero exit expected"
+          sha256sum -c MANIFEST.sha256
