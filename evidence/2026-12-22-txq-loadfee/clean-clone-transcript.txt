@@ -1,0 +1,1349 @@
+$ cp -r <staged pack> /tmp/clean-txq-loadfee && cd /tmp/clean-txq-loadfee/evidence/2026-12-22-txq-loadfee
+$ python3 harness/model.py
+{
+  "cases": [
+    {
+      "actual": 256,
+      "case": "base_level_256",
+      "expected": 256,
+      "pass": true
+    },
+    {
+      "actual": [
+        20,
+        2000,
+        25,
+        128000,
+        32,
+        1000,
+        256,
+        20,
+        50,
+        10,
+        2
+      ],
+      "case": "setup_defaults",
+      "expected": [
+        20,
+        2000,
+        25,
+        128000,
+        32,
+        1000,
+        256,
+        20,
+        50,
+        10,
+        2
+      ],
+      "pass": true
+    },
+    {
+      "actual": -392,
+      "case": "ter_tel_can_not_queue",
+      "expected": -392,
+      "pass": true
+    },
+    {
+      "actual": -391,
+      "case": "ter_tel_balance",
+      "expected": -391,
+      "pass": true
+    },
+    {
+      "actual": -390,
+      "case": "ter_tel_blocks",
+      "expected": -390,
+      "pass": true
+    },
+    {
+      "actual": -389,
+      "case": "ter_tel_blocked",
+      "expected": -389,
+      "pass": true
+    },
+    {
+      "actual": -388,
+      "case": "ter_tel_fee",
+      "expected": -388,
+      "pass": true
+    },
+    {
+      "actual": -387,
+      "case": "ter_tel_full",
+      "expected": -387,
+      "pass": true
+    },
+    {
+      "actual": -394,
+      "case": "ter_tel_insuf_fee_p",
+      "expected": -394,
+      "pass": true
+    },
+    {
+      "actual": -190,
+      "case": "ter_tef_past_seq",
+      "expected": -190,
+      "pass": true
+    },
+    {
+      "actual": -180,
+      "case": "ter_tef_no_ticket",
+      "expected": -180,
+      "pass": true
+    },
+    {
+      "actual": -96,
+      "case": "ter_ter_no_account",
+      "expected": -96,
+      "pass": true
+    },
+    {
+      "actual": -92,
+      "case": "ter_ter_pre_seq",
+      "expected": -92,
+      "pass": true
+    },
+    {
+      "actual": -89,
+      "case": "ter_ter_queued",
+      "expected": -89,
+      "pass": true
+    },
+    {
+      "actual": -88,
+      "case": "ter_ter_pre_ticket",
+      "expected": -88,
+      "pass": true
+    },
+    {
+      "actual": 256,
+      "case": "fee_level_reference",
+      "expected": 256,
+      "pass": true
+    },
+    {
+      "actual": 512,
+      "case": "fee_level_double",
+      "expected": 512,
+      "pass": true
+    },
+    {
+      "actual": 281,
+      "case": "fee_level_floor",
+      "expected": 281,
+      "pass": true
+    },
+    {
+      "actual": 0,
+      "case": "fee_level_zero_paid",
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "actual": 256,
+      "case": "fee_level_zero_base_default",
+      "expected": 256,
+      "pass": true
+    },
+    {
+      "actual": 512,
+      "case": "fee_level_zero_base_zero_default",
+      "expected": 512,
+      "pass": true
+    },
+    {
+      "actual": 10,
+      "case": "to_drops_reference",
+      "expected": 10,
+      "pass": true
+    },
+    {
+      "actual": 10,
+      "case": "to_drops_floor",
+      "expected": 10,
+      "pass": true
+    },
+    {
+      "actual": 281,
+      "case": "to_fee_level_floor",
+      "expected": 281,
+      "pass": true
+    },
+    {
+      "actual": 640,
+      "case": "increase_25pct_512",
+      "expected": 640,
+      "pass": true
+    },
+    {
+      "actual": 638,
+      "case": "increase_floor",
+      "expected": 638,
+      "pass": true
+    },
+    {
+      "actual": 256,
+      "case": "scale_below_target_base",
+      "expected": 256,
+      "pass": true
+    },
+    {
+      "actual": 256,
+      "case": "scale_at_target_base",
+      "expected": 256,
+      "pass": true
+    },
+    {
+      "actual": 136125,
+      "case": "scale_just_above_target",
+      "expected": 136125,
+      "pass": true
+    },
+    {
+      "actual": 512000,
+      "case": "scale_double_target",
+      "expected": 512000,
+      "pass": true
+    },
+    {
+      "actual": 2048000,
+      "case": "scale_quadratic_growth",
+      "expected": 2048000,
+      "pass": true
+    },
+    {
+      "actual": [
+        true,
+        5
+      ],
+      "case": "series_sum_squares_2",
+      "expected": [
+        true,
+        5
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        false,
+        18446744073709551615
+      ],
+      "case": "series_sum_squares_overflow",
+      "expected": [
+        false,
+        18446744073709551615
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        true,
+        264125
+      ],
+      "case": "series_total_two",
+      "expected": [
+        true,
+        264125
+      ],
+      "pass": true
+    },
+    {
+      "actual": false,
+      "case": "series_overflow_not_ok",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "actual": 128000,
+      "case": "multiplier_empty_minimum",
+      "expected": 128000,
+      "pass": true
+    },
+    {
+      "actual": 128000,
+      "case": "multiplier_below_minimum_floored",
+      "expected": 128000,
+      "pass": true
+    },
+    {
+      "actual": 200000,
+      "case": "multiplier_odd_median",
+      "expected": 200000,
+      "pass": true
+    },
+    {
+      "actual": 150000,
+      "case": "multiplier_even_average_plus_one",
+      "expected": 150000,
+      "pass": true
+    },
+    {
+      "actual": [
+        32,
+        []
+      ],
+      "case": "expected_no_growth_small_ledger",
+      "expected": [
+        32,
+        []
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        600,
+        [
+          600
+        ]
+      ],
+      "case": "expected_grows_to_inflated",
+      "expected": [
+        600,
+        [
+          600
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        486,
+        [
+          300,
+          360
+        ]
+      ],
+      "case": "expected_shrinks_slowly",
+      "expected": [
+        486,
+        [
+          300,
+          360
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": 400,
+      "case": "expected_capped_by_maximum",
+      "expected": 400,
+      "pass": true
+    },
+    {
+      "actual": [
+        50,
+        []
+      ],
+      "case": "expected_time_leap_halves",
+      "expected": [
+        50,
+        []
+      ],
+      "pass": true
+    },
+    {
+      "actual": 32,
+      "case": "expected_time_leap_floor_minimum",
+      "expected": 32,
+      "pass": true
+    },
+    {
+      "actual": [
+        1000,
+        1000,
+        null
+      ],
+      "case": "ctor_target_raised_to_minimum",
+      "expected": [
+        1000,
+        1000,
+        null
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        32,
+        256,
+        256
+      ],
+      "case": "ctor_maximum_raised_to_target",
+      "expected": [
+        32,
+        256,
+        256
+      ],
+      "pass": true
+    },
+    {
+      "actual": "telCAN_NOT_QUEUE",
+      "case": "held_prev_txn_id",
+      "expected": "telCAN_NOT_QUEUE",
+      "pass": true
+    },
+    {
+      "actual": "telCAN_NOT_QUEUE",
+      "case": "held_account_txn_id",
+      "expected": "telCAN_NOT_QUEUE",
+      "pass": true
+    },
+    {
+      "actual": "telCAN_NOT_QUEUE",
+      "case": "held_fail_hard",
+      "expected": "telCAN_NOT_QUEUE",
+      "pass": true
+    },
+    {
+      "actual": "telCAN_NOT_QUEUE",
+      "case": "held_last_valid_too_close",
+      "expected": "telCAN_NOT_QUEUE",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "held_last_valid_at_buffer_ok",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "held_new_account_ok",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "held_replacement_ok_at_cap",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "held_under_account_cap",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "telCAN_NOT_QUEUE_FULL",
+      "case": "held_at_cap_ticket_full",
+      "expected": "telCAN_NOT_QUEUE_FULL",
+      "pass": true
+    },
+    {
+      "actual": "telCAN_NOT_QUEUE_FULL",
+      "case": "held_at_cap_wrong_seq_full",
+      "expected": "telCAN_NOT_QUEUE_FULL",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "held_at_cap_gap_fill_ok",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "telCAN_NOT_QUEUE_FULL",
+      "case": "held_at_cap_top_off_full",
+      "expected": "telCAN_NOT_QUEUE_FULL",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "blocker_empty_ok",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "blocker_replaces_lone_ok",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "telCAN_NOT_QUEUE_BLOCKS",
+      "case": "blocker_with_others_blocks",
+      "expected": "telCAN_NOT_QUEUE_BLOCKS",
+      "pass": true
+    },
+    {
+      "actual": "telCAN_NOT_QUEUE_BLOCKS",
+      "case": "blocker_not_replacing_lone_blocks",
+      "expected": "telCAN_NOT_QUEUE_BLOCKS",
+      "pass": true
+    },
+    {
+      "actual": "telCAN_NOT_QUEUE_BLOCKED",
+      "case": "blocked_by_lone_blocker",
+      "expected": "telCAN_NOT_QUEUE_BLOCKED",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "blocked_replacing_blocker_ok",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "telCAN_NOT_QUEUE_FEE",
+      "case": "replacement_equal_125_rejected",
+      "expected": "telCAN_NOT_QUEUE_FEE",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "replacement_above_125_ok",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "replacement_floor_boundary",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "tefPAST_SEQ",
+      "case": "seq_past",
+      "expected": "tefPAST_SEQ",
+      "pass": true
+    },
+    {
+      "actual": "terPRE_SEQ",
+      "case": "seq_pre",
+      "expected": "terPRE_SEQ",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "seq_exact_ok",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "tefNO_TICKET",
+      "case": "ticket_missing_low",
+      "expected": "tefNO_TICKET",
+      "pass": true
+    },
+    {
+      "actual": "terPRE_TICKET",
+      "case": "ticket_missing_future",
+      "expected": "terPRE_TICKET",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "ticket_present_ok",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "telCAN_NOT_QUEUE_BALANCE",
+      "case": "balance_fees_equal_balance",
+      "expected": "telCAN_NOT_QUEUE_BALANCE",
+      "pass": true
+    },
+    {
+      "actual": "telCAN_NOT_QUEUE_BALANCE",
+      "case": "balance_fees_equal_reserve",
+      "expected": "telCAN_NOT_QUEUE_BALANCE",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "balance_reserve_ignored_small",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "balance_under_both_ok",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "telCAN_NOT_QUEUE_FULL",
+      "case": "full_equal_level_rejected",
+      "expected": "telCAN_NOT_QUEUE_FULL",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "full_above_cheapest_ok",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "telCAN_NOT_QUEUE_FULL",
+      "case": "full_average_binds",
+      "expected": "telCAN_NOT_QUEUE_FULL",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "full_above_average_ok",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "telCAN_NOT_QUEUE_FULL",
+      "case": "full_same_account_only",
+      "expected": "telCAN_NOT_QUEUE_FULL",
+      "pass": true
+    },
+    {
+      "actual": false,
+      "case": "is_full_no_maximum",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "actual": true,
+      "case": "is_full_at_maximum",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "actual": true,
+      "case": "is_full_95_percent",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "actual": false,
+      "case": "is_full_95_percent_below",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "actual": "telINSUF_FEE_P",
+      "case": "series_underpaid_insuf",
+      "expected": "telINSUF_FEE_P",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "series_exact_ok",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "telINSUF_FEE_P",
+      "case": "series_overflow_insuf",
+      "expected": "telINSUF_FEE_P",
+      "pass": true
+    },
+    {
+      "actual": [
+        "hi",
+        "mid",
+        "lo"
+      ],
+      "case": "order_fee_descending",
+      "expected": [
+        "hi",
+        "mid",
+        "lo"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "a",
+        "b"
+      ],
+      "case": "order_tie_xor_parent",
+      "expected": [
+        "a",
+        "b"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "b",
+        "a"
+      ],
+      "case": "order_tie_flips_with_parent",
+      "expected": [
+        "b",
+        "a"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "a1",
+        "b1"
+      ],
+      "case": "accept_skips_nonfirst_seq",
+      "expected": [
+        "a1",
+        "b1"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "a1"
+      ],
+      "case": "accept_breaks_below_required",
+      "expected": [
+        "a1"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "t1"
+      ],
+      "case": "accept_ticket_not_seq_skipped",
+      "expected": [
+        "t1"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "remove-applied",
+        10,
+        null
+      ],
+      "case": "outcome_applied_removed",
+      "expected": [
+        "remove-applied",
+        10,
+        null
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "remove-failed",
+        10,
+        "dropPenalty"
+      ],
+      "case": "outcome_tef_removed_drop_penalty",
+      "expected": [
+        "remove-failed",
+        10,
+        "dropPenalty"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "remove-failed",
+        10,
+        "dropPenalty"
+      ],
+      "case": "outcome_tem_removed_drop_penalty",
+      "expected": [
+        "remove-failed",
+        10,
+        "dropPenalty"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "keep",
+        9,
+        null
+      ],
+      "case": "outcome_tel_kept_decremented",
+      "expected": [
+        "keep",
+        9,
+        null
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "keep",
+        9,
+        null
+      ],
+      "case": "outcome_ter_kept_decremented",
+      "expected": [
+        "keep",
+        9,
+        null
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "remove-failed",
+        0,
+        "retryPenalty"
+      ],
+      "case": "outcome_exhausted_removed_retry_penalty",
+      "expected": [
+        "remove-failed",
+        0,
+        "retryPenalty"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "keep",
+        1,
+        null
+      ],
+      "case": "outcome_retry_penalty_clamps_to_one",
+      "expected": [
+        "keep",
+        1,
+        null
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "keep",
+        1,
+        null
+      ],
+      "case": "outcome_retry_penalty_at_two_decrements",
+      "expected": [
+        "keep",
+        1,
+        null
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "drop-self-ticket",
+        9,
+        null
+      ],
+      "case": "outcome_drop_penalty_ticket_dropped",
+      "expected": [
+        "drop-self-ticket",
+        9,
+        null
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "drop-last",
+        9,
+        null
+      ],
+      "case": "outcome_drop_penalty_seq_drops_last",
+      "expected": [
+        "drop-last",
+        9,
+        null
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "keep",
+        9,
+        null
+      ],
+      "case": "outcome_drop_penalty_not_full_kept",
+      "expected": [
+        "keep",
+        9,
+        null
+      ],
+      "pass": true
+    },
+    {
+      "actual": 11,
+      "case": "retries_until_removed_11",
+      "expected": 11,
+      "pass": true
+    },
+    {
+      "actual": 2000,
+      "case": "max_size_minimum_binds",
+      "expected": 2000,
+      "pass": true
+    },
+    {
+      "actual": 10000,
+      "case": "max_size_expected_binds",
+      "expected": 10000,
+      "pass": true
+    },
+    {
+      "actual": 2000,
+      "case": "max_size_time_leap_unchanged",
+      "expected": 2000,
+      "pass": true
+    },
+    {
+      "actual": true,
+      "case": "expiry_at_ledger_seq",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "actual": false,
+      "case": "expiry_after_ledger_seq",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "actual": false,
+      "case": "expiry_no_last_valid",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "actual": 10,
+      "case": "next_queuable_empty",
+      "expected": 10,
+      "pass": true
+    },
+    {
+      "actual": 13,
+      "case": "next_queuable_contiguous",
+      "expected": 13,
+      "pass": true
+    },
+    {
+      "actual": 11,
+      "case": "next_queuable_gap",
+      "expected": 11,
+      "pass": true
+    },
+    {
+      "actual": 16,
+      "case": "next_queuable_ticket_jump",
+      "expected": 16,
+      "pass": true
+    },
+    {
+      "actual": 10,
+      "case": "next_queuable_stale_ignored",
+      "expected": 10,
+      "pass": true
+    },
+    {
+      "actual": false,
+      "case": "direct_no_account_fallthrough",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "actual": false,
+      "case": "direct_seq_mismatch_fallthrough",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "actual": true,
+      "case": "direct_ticket_any_seq",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "actual": true,
+      "case": "direct_fee_equal_required",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "actual": false,
+      "case": "direct_fee_below_required",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "actual": 256,
+      "case": "min_processing_not_full",
+      "expected": 256,
+      "pass": true
+    },
+    {
+      "actual": 513,
+      "case": "min_processing_full_cheapest_plus_one",
+      "expected": 513,
+      "pass": true
+    },
+    {
+      "actual": 20,
+      "case": "required_fee_drops",
+      "expected": 20,
+      "pass": true
+    },
+    {
+      "actual": 20,
+      "case": "rpc_open_fee_exact",
+      "expected": 20,
+      "pass": true
+    },
+    {
+      "actual": 11,
+      "case": "rpc_open_fee_bumped",
+      "expected": 11,
+      "pass": true
+    },
+    {
+      "actual": 2,
+      "case": "rpc_open_fee_zero_base_escalated",
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "actual": 0,
+      "case": "rpc_open_fee_zero_base_reference",
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "actual": [
+        1000,
+        100
+      ],
+      "case": "config_clamps",
+      "expected": [
+        1000,
+        100
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        0,
+        0
+      ],
+      "case": "config_clamps_zero",
+      "expected": [
+        0,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "actual": 256,
+      "case": "load_initial_factor",
+      "expected": 256,
+      "pass": true
+    },
+    {
+      "actual": [
+        false,
+        256,
+        true
+      ],
+      "case": "load_first_raise_no_change",
+      "expected": [
+        false,
+        256,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        true,
+        320
+      ],
+      "case": "load_second_raise_quarter",
+      "expected": [
+        true,
+        320
+      ],
+      "pass": true
+    },
+    {
+      "actual": 625,
+      "case": "load_raise_sequence_625",
+      "expected": 625,
+      "pass": true
+    },
+    {
+      "actual": [
+        true,
+        469
+      ],
+      "case": "load_lower_quarter",
+      "expected": [
+        true,
+        469
+      ],
+      "pass": true
+    },
+    {
+      "actual": 0,
+      "case": "load_lower_resets_raise_count",
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "actual": [
+        true,
+        256
+      ],
+      "case": "load_lower_floors_at_normal",
+      "expected": [
+        true,
+        256
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        false,
+        256
+      ],
+      "case": "load_lower_at_normal_no_change",
+      "expected": [
+        false,
+        256
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        true,
+        1280
+      ],
+      "case": "load_raise_jumps_to_remote_first",
+      "expected": [
+        true,
+        1280
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        false,
+        256000000
+      ],
+      "case": "load_raise_at_cap_no_change",
+      "expected": [
+        false,
+        256000000
+      ],
+      "pass": true
+    },
+    {
+      "actual": 256000000,
+      "case": "load_max_value",
+      "expected": 256000000,
+      "pass": true
+    },
+    {
+      "actual": 1024,
+      "case": "load_factor_max_of_three",
+      "expected": 1024,
+      "pass": true
+    },
+    {
+      "actual": [
+        512,
+        1024
+      ],
+      "case": "load_scaling_factors_pair",
+      "expected": [
+        512,
+        1024
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        false,
+        true
+      ],
+      "case": "load_is_loaded_cluster_only",
+      "expected": [
+        false,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "actual": 0,
+      "case": "scale_load_zero_fee",
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "actual": 10000,
+      "case": "scale_load_normal",
+      "expected": 10000,
+      "pass": true
+    },
+    {
+      "actual": 20000,
+      "case": "scale_load_double",
+      "expected": 20000,
+      "pass": true
+    },
+    {
+      "actual": 1,
+      "case": "scale_load_floor",
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "actual": 10000,
+      "case": "scale_load_cluster_not_in_first_factor",
+      "expected": 10000,
+      "pass": true
+    },
+    {
+      "actual": 40000,
+      "case": "scale_load_remote_binds",
+      "expected": 40000,
+      "pass": true
+    },
+    {
+      "actual": 10000,
+      "case": "scale_load_unlimited_privilege",
+      "expected": 10000,
+      "pass": true
+    },
+    {
+      "actual": 40000,
+      "case": "scale_load_unlimited_at_4x_no_privilege",
+      "expected": 40000,
+      "pass": true
+    },
+    {
+      "actual": 10000,
+      "case": "scale_load_unlimited_below_4x_privilege",
+      "expected": 10000,
+      "pass": true
+    },
+    {
+      "actual": 20000,
+      "case": "scale_load_not_unlimited_no_privilege",
+      "expected": 20000,
+      "pass": true
+    },
+    {
+      "actual": "telINSUF_FEE_P",
+      "case": "min_fee_gate_insufficient",
+      "expected": "telINSUF_FEE_P",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "min_fee_gate_exact_ok",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "min_fee_gate_closed_ledger_skipped",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": 256,
+      "case": "remote_fee_empty_base",
+      "expected": 256,
+      "pass": true
+    },
+    {
+      "actual": 512,
+      "case": "remote_fee_odd_median",
+      "expected": 512,
+      "pass": true
+    },
+    {
+      "actual": 512,
+      "case": "remote_fee_even_upper_median",
+      "expected": 512,
+      "pass": true
+    },
+    {
+      "actual": 512000,
+      "case": "server_load_escalation_binds",
+      "expected": 512000,
+      "pass": true
+    },
+    {
+      "actual": 1024,
+      "case": "server_load_server_binds",
+      "expected": 1024,
+      "pass": true
+    },
+    {
+      "actual": "18bcd8c01e64714493e3cb7a4b9483728e470cbc8bb1dc8b7da252ce68b86a7b",
+      "case": "constants_canonical_sha256_full",
+      "expected": "18bcd8c01e64714493e3cb7a4b9483728e470cbc8bb1dc8b7da252ce68b86a7b",
+      "pass": true
+    }
+  ],
+  "constants_canonical_sha256": "18bcd8c01e64714493e3cb7a4b9483728e470cbc8bb1dc8b7da252ce68b86a7b",
+  "overall_pass": true,
+  "pinned_commit": "0085a1ff885d6a446369cf73a4430f75af22be55"
+}HARNESS PASS: all 166 cases passed
+
+exit:0
+$ bash scripts/verify-upstream-pin.sh
++ git init /tmp/tmp.QShFlzGmbL && cd /tmp/tmp.QShFlzGmbL
++ git remote add origin https://github.com/postfiatorg/postfiatd.git
++ git fetch --depth 1 origin 0085a1ff885d6a446369cf73a4430f75af22be55
++ git checkout FETCH_HEAD
++ git rev-parse HEAD
+0085a1ff885d6a446369cf73a4430f75af22be55
+PIN VERIFIED: HEAD == 0085a1ff885d6a446369cf73a4430f75af22be55
++ grep -n baseLevel src/xrpld/app/misc/TxQ.h
+64:    static constexpr FeeLevel64 baseLevel{256};
+100:        FeeLevel64 minimumEscalationMultiplier = baseLevel * 500;
+865:    return mulDiv(level, baseFee, TxQ::baseLevel)
+872:    return mulDiv(drops, TxQ::baseLevel, baseFee)
++ grep -n retrySequencePercent src/xrpld/app/misc/TxQ.h
+97:        std::uint32_t retrySequencePercent = 25;
++ grep -n telCAN_NOT_QUEUE_FEE include/xrpl/protocol/TER.h
+63:    telCAN_NOT_QUEUE_FEE,
++ grep -n terQUEUED src/xrpld/app/misc/detail/TxQ.cpp
+1350:    return {terQUEUED, false};
++ grep -n scaleFeeLevel src/xrpld/app/misc/detail/TxQ.cpp
+173:TxQ::FeeMetrics::scaleFeeLevel(Snapshot const& snapshot, OpenView const& view)
+1675:    return FeeMetrics::scaleFeeLevel(metricsSnapshot, view);
+1794:    result.openLedgerFeeLevel = FeeMetrics::scaleFeeLevel(snapshot, view);
+1810:    auto const fee = FeeMetrics::scaleFeeLevel(snapshot, view);
++ grep -n lftNormalFee src/xrpld/app/misc/LoadFeeTrack.h
+50:        , localTxnLoadFee_(lftNormalFee)
+51:        , remoteTxnLoadFee_(lftNormalFee)
+52:        , clusterTxnLoadFee_(lftNormalFee)
+91:        return lftNormalFee;
+129:        return (raiseCount_ != 0) || (localTxnLoadFee_ != lftNormalFee);
+136:        return (raiseCount_ != 0) || (localTxnLoadFee_ != lftNormalFee) ||
+137:            (clusterTxnLoadFee_ != lftNormalFee);
+141:    static std::uint32_t constexpr lftNormalFee =
+147:    static std::uint32_t constexpr lftFeeMax = lftNormalFee * 1000000;
+152:    std::uint32_t localTxnLoadFee_;   // Scale factor, lftNormalFee = normal fee
+153:    std::uint32_t remoteTxnLoadFee_;  // Scale factor, lftNormalFee = normal fee
+155:        clusterTxnLoadFee_;  // Scale factor, lftNormalFee = normal fee
++ grep -n raiseLocalFee src/xrpld/app/misc/detail/LoadFeeTrack.cpp
+32:LoadFeeTrack::raiseLocalFee()
+UPSTREAM PIN CHECK PASS
+exit:0
+$ sha256sum -c MANIFEST.sha256
+REPORT.md: OK
+INDEX.md: OK
+harness/model.py: OK
+scripts/verify-upstream-pin.sh: OK
+logs/harness.json: OK
+logs/harness.log: OK
+exit:0
+$ tamper detection: printf X >> REPORT.md (copy) && sha256sum -c MANIFEST.sha256
+REPORT.md: FAILED
+INDEX.md: OK
+harness/model.py: OK
+scripts/verify-upstream-pin.sh: OK
+logs/harness.json: OK
+logs/harness.log: OK
+sha256sum: WARNING: 1 computed checksum did NOT match
+exit:1 (nonzero expected: tamper detected)
+CLEAN CLONE PASS (local staged copy; CI repeats from public repo at exact commit)
+--- manifest regenerated after transcript to cover it; CI verifies final manifest from public clean clone ---
